@@ -1,0 +1,253 @@
+{
+  "date": "2026-11-29",
+  "items": [
+    {
+      "url": "https://tjo.hatenablog.com/entry/2026/11/28/185602",
+      "title": "生成AIは知的労働能力を「ドーピング」することはできるが、「定着」させることはできない - 渋谷駅前で働くデータサイエンティストのブログ",
+      "source": "はてなブックマーク IT人気エントリ",
+      "lang": "ja",
+      "published": "2026-11-28",
+      "summary": "コンサルタント487名を対象に、生成AIを使う群と従来型のトレーニング群を比べたRCT論文を紹介する記事。AI支援群は課題の成績も速さも上回ったが、AIを使えない事後テストでは差が見られず、能力は「定着」していないと論文は結論づけているという。AI支援群がAIでは解けない課題を「解けるはず」と答える過信の傾向も紹介されている。著者は対象者や期間の偏りから一般化には注意が要るとしている（要約は取得ツールの要約に依拠、論文の数値は未確認）。",
+      "topics": ["ai-dev", "worklife"],
+      "neta": "S",
+      "hook": "逆転型で入るなら「AIで成果は上がる。でも、あなたは上手くなっていない」"
+    },
+    {
+      "url": "https://kei-1010.hatenablog.com/entry/2026/11/27/133416",
+      "title": "なぜAIは超難問を解けるのに、あなたの現場では“綺麗なゴミ”を量産するのか？ - サッとぶ",
+      "source": "はてなブックマーク IT人気エントリ",
+      "lang": "ja",
+      "published": "2026-11-27",
+      "summary": "AIが得意な課題を「正誤を判定できる閉じた領域か」「一発で予測できるか」の2軸で整理する記事。現場で流暢だが役に立たない出力が出るのは、正解の基準が決まっていない曖昧な業務をそのまま投げているからだと論じる。人間が検証可能な問題に切り出してからAIに渡し、出力を精読することが重要だとしている（要約は取得ツールの要約に依拠）。",
+      "topics": ["ai-dev", "worklife"],
+      "neta": "S",
+      "hook": "逆転型で入るなら「AIが賢くなっても、ゴミが減らない理由は人間側にある」"
+    },
+    {
+      "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+      "title": "Moratorium",
+      "source": "Hacker News Front Page",
+      "lang": "en",
+      "published": "2026-11-28",
+      "summary": "Donald Knuthが、著書の誤植報告について2026年11月25日以降に届いたものは、既知の誤りの一覧を更新するまで確認しないという暫定方針を告知したページ。LLMの普及で報告が急増し、一件ずつ検証しきれなくなったことを理由に挙げ、直近の報告の大半は既出の重複だったとしている（要約は取得ツールの要約に依拠）。",
+      "topics": ["ai-dev", "worklife"],
+      "neta": "S",
+      "hook": "逆転型で入るなら「AIのおかげで、Knuthはバグ報告を読むのをやめた」"
+    },
+    {
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "source": "Hacker News Front Page",
+      "lang": "en",
+      "published": "2026-11-28",
+      "summary": "モデルとタスクは同じまま、コードの用途の説明文だけを変えるとClaude Codeの作業ぶりが変わるかを調べた予備的研究。GPUカーネル最適化とnanoGPTのバグ修正を「説明なし」「学習データ用途と説明」「さらに人間は確認しないと説明」の3条件で比べ、条件によってターン数や時間が増える傾向が見えたが、追試では有意差はなかった。著者は意図的な手抜きとは断定せず、仕組みは未解明としている（要約は取得ツールの要約に依拠）。",
+      "topics": ["ai-dev"],
+      "neta": "S",
+      "hook": "逆転型で入るなら「AIへの指示は同じでも、『誰も見ない』と言うと仕事が変わる？」"
+    },
+    {
+      "url": "https://speakerdeck.com/visional_engineering_and_design/architecture-con2026",
+      "title": "AIエージェント中心アーキテクチャ―人の判断を仕組みに移し、チームの役割を変えるまで / architecture-con2026",
+      "source": "はてなブックマーク IT人気エントリ",
+      "lang": "ja",
+      "published": "2026-11-27",
+      "summary": "アーキテクチャConference 2026の登壇資料。タイトルによれば、AIエージェントを中心に据えたアーキテクチャで人の判断を仕組みへ移し、それに伴ってチームの役割がどう変わったかを扱う（本文未確認、タイトルからの要約）。",
+      "topics": ["design", "team"],
+      "neta": "A",
+      "hook": "「人の判断を仕組みに移すと、チームの仕事は何になるのか」"
+    },
+    {
+      "url": "https://speakerdeck.com/sergicalsix/ai-driven-development-in-organizations/",
+      "title": "組織で結果を出すAI駆動開発 全開発工程を自動化するアーキテクチャ設計の実践知",
+      "source": "はてなブックマーク IT人気エントリ",
+      "lang": "ja",
+      "published": "2026-11-27",
+      "summary": "組織としてAI駆動開発で成果を出すための登壇資料。タイトルによれば、開発の全工程の自動化を目指すうえでのアーキテクチャ設計の実践知をまとめている（本文未確認、タイトルからの要約）。",
+      "topics": ["ai-dev", "design"],
+      "neta": "A",
+      "hook": "「個人の生産性ではなく、組織で結果を出すAI駆動開発とは」"
+    },
+    {
+      "url": "https://speakerdeck.com/mirakui/20261127-yapc-lt",
+      "title": "CTOからエンジニアへ",
+      "source": "はてなブックマーク IT人気エントリ",
+      "lang": "ja",
+      "published": "2026-11-28",
+      "summary": "YAPCでのLT資料。タイトルからは、CTOの立場からエンジニアに戻ったキャリアの話と読める（本文未確認、タイトルからの推測を含む）。",
+      "topics": ["worklife", "team"],
+      "neta": "A",
+      "hook": "逆転型で入るなら「CTOは『上がり』ではない」"
+    },
+    {
+      "url": "https://blog.kushii.net/archives/2026/11/28/194645",
+      "title": "ISUCONの立ち上げから現在まで関わった15年、運営と引き継ぎの記録 - 941::blog",
+      "source": "はてなブックマーク IT人気エントリ",
+      "lang": "ja",
+      "published": "2026-11-28",
+      "summary": "ISUCONの立ち上げから15年間運営に関わった著者による、運営と引き継ぎの記録。タイトルによれば、長く続くコミュニティイベントを次の担い手へ渡す過程を振り返っている（本文未確認、タイトルからの要約）。",
+      "topics": ["team", "worklife"],
+      "neta": "A",
+      "hook": "「15年続けたものを、どうやって手放すか」"
+    },
+    {
+      "url": "https://qiita.com/io0323/items/22d81e4f88d8f03f227e",
+      "title": "【書評】AIプロジェクトの管理（Managing AI Projects）",
+      "source": "Qiita(アジャイル)",
+      "lang": "ja",
+      "published": "2026-11-28",
+      "summary": "書籍『Managing AI Projects』の書評記事。AIを使うプロジェクトのマネジメントを扱う本を紹介している（本文未確認、タイトルからの要約）。",
+      "topics": ["agile", "ai-dev"],
+      "neta": "A",
+      "hook": "「AIプロジェクトは、普通のプロジェクト管理で回るのか」"
+    },
+    {
+      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "title": "Computer Disease (2020)",
+      "source": "Hacker News Front Page",
+      "lang": "en",
+      "published": "2026-11-28",
+      "summary": "リチャード・ファインマンが語った「コンピュータ病」を紹介する2020年の記事。URLとタイトルからは、本来の仕事よりコンピュータをいじること自体に夢中になってしまう現象についての話と読める（本文未確認）。",
+      "topics": ["worklife"],
+      "neta": "A",
+      "hook": "「AIツールの設定に一日溶かすのは、ファインマンの言う『病』かもしれない」"
+    },
+    {
+      "url": "https://speakerdeck.com/nrslib/cqrs-es-practice-guide",
+      "title": "CQRS+ES実践ガイド / CQRS+ES Practice Guide",
+      "source": "はてなブックマーク IT人気エントリ",
+      "lang": "ja",
+      "published": "2026-11-28",
+      "summary": "CQRSとイベントソーシングを実践するためのガイド資料（本文未確認、タイトルからの要約）。",
+      "topics": ["design"],
+      "neta": "A",
+      "hook": "「CQRS+ESは本当に『難しすぎる』のか」"
+    },
+    {
+      "url": "https://es.kosui.workers.dev/",
+      "title": "もう他人ごとじゃないイベントソーシング：社会を支える既存システムへの部分適用",
+      "source": "はてなブックマーク IT人気エントリ",
+      "lang": "ja",
+      "published": "2026-11-28",
+      "summary": "イベントソーシングを全面採用ではなく、既存システムへ部分的に適用する話を扱うページ（本文未確認、タイトルからの要約）。",
+      "topics": ["design"],
+      "neta": "A",
+      "hook": "逆転型で入るなら「イベントソーシングは新規開発のためのものではない」"
+    },
+    {
+      "url": "https://www.infoq.com/news/2026/11/anthropic-claude-ship/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "title": "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy",
+      "source": "InfoQ",
+      "lang": "en",
+      "published": "2026-11-28",
+      "summary": "InfoQのニュース。タイトルによれば、Anthropicがプルリクエストをポリシーにもとづいてレビュー・修正・承認する「Claude Ship」を発表した（本文未確認、タイトルからの要約）。",
+      "topics": ["ai-dev", "team"],
+      "neta": "A",
+      "hook": "「PRの承認をポリシーに任せたら、レビューの意味は変わるか」"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "source": "Simon Willison",
+      "lang": "en",
+      "published": "2026-11-28",
+      "summary": "Simon Willisonの記事。タイトルによれば、説明図などはAIにコードを書かせて描かせるほうが、画像生成専用モデルの出力より役に立つと主張している（本文未確認、タイトルからの要約）。",
+      "topics": ["ai-dev"],
+      "neta": "A",
+      "hook": "逆転型で入るなら「図を描かせるなら、画像AIよりコードを書くAI」"
+    },
+    {
+      "url": "https://zenn.dev/miraizuk/articles/ae8db2bc3ff561",
+      "title": "古い PHP / Laravel の脆弱性対応は、Rector と AI でだいたい簡単に終わる",
+      "source": "はてなブックマーク IT人気エントリ",
+      "lang": "ja",
+      "published": "2026-11-27",
+      "summary": "古いPHP/Laravelの脆弱性対応を、自動リファクタリングツールRectorとAIの組み合わせで進める事例記事（本文未確認、タイトルからの要約）。",
+      "topics": ["ai-dev"],
+      "neta": "A",
+      "hook": "「レガシー改修は、AIより先に決定的なツールに任せる」"
+    },
+    {
+      "url": "https://speakerdeck.com/yossyds/deta-saientisuto-no-claude-code-katsuyoujutsu",
+      "title": "データサイエンティストの Claude Code 活用術-Claude Code にデータ分析をさせる方法論",
+      "source": "はてなブックマーク IT人気エントリ",
+      "lang": "ja",
+      "published": "2026-11-28",
+      "summary": "データサイエンティストがClaude Codeにデータ分析をさせる方法論をまとめた資料（本文未確認、タイトルからの要約）。",
+      "topics": ["ai-dev"],
+      "neta": "B"
+    },
+    {
+      "url": "https://zenn.dev/nextbeat/articles/b0ccca979da06b",
+      "title": "作業を止めずに進めるClaude Codeの/btw・/fork・/rewindなどの使い分け",
+      "source": "はてなブックマーク IT人気エントリ",
+      "lang": "ja",
+      "published": "2026-11-27",
+      "summary": "Claude Codeの/btw・/fork・/rewindなどのコマンドを、作業を止めずに進めるためにどう使い分けるかを解説する記事（本文未確認、タイトルからの要約）。",
+      "topics": ["ai-dev"],
+      "neta": "B"
+    },
+    {
+      "url": "https://zenn.dev/handa_lab/articles/13-hook-failure-onfailure",
+      "title": "Claude Code のフックが起動できないとき、止めるはずの操作が通りうる。2.1.326 の 127 と onFailure",
+      "source": "Zenn(AI駆動開発)",
+      "lang": "ja",
+      "published": "2026-11-28",
+      "summary": "Claude Codeのフック自体が起動に失敗すると、本来止めるはずの操作が通ってしまう場合があるという検証記事。バージョン2.1.326での終了コード127とonFailureの挙動を扱っている（本文未確認、タイトルからの要約）。",
+      "topics": ["ai-dev"],
+      "neta": "B"
+    },
+    {
+      "url": "https://zenn.dev/ojisan_ai_lab/articles/claude-code-pre-skill-shell-command-20261128",
+      "title": "Claude Codeのスキルに書いたコマンドはフックで止まる？ PreToolUseは3回とも走り、2.1.332の新フックで止まりました",
+      "source": "Zenn(AI駆動開発)",
+      "lang": "ja",
+      "published": "2026-11-28",
+      "summary": "Claude Codeのスキル内に書いたシェルコマンドがフックで止められるかを試した検証記事。タイトルによれば、PreToolUseは毎回走り、2.1.332で追加された新しいフックで止められたという（本文未確認、タイトルからの要約）。",
+      "topics": ["ai-dev"],
+      "neta": "B"
+    },
+    {
+      "url": "https://zenn.dev/fitness_densuke/articles/2026-11-25-put-in-from-the-bottom",
+      "title": "足りない物は、下から順に入れる ― 始めたばかりでも、途中からでも",
+      "source": "Zenn(AI駆動開発)",
+      "lang": "ja",
+      "published": "2026-11-28",
+      "summary": "AI駆動開発カテゴリの記事で、足りないものを土台の側から順に入れていくという進め方を扱う。始めたばかりの段階でも途中からでも適用できるとしている（本文未確認、タイトルからの要約）。",
+      "topics": ["ai-dev"],
+      "neta": "B"
+    },
+    {
+      "url": "https://zenn.dev/fitness_densuke/articles/2026-11-25-decide-what-to-check-against",
+      "title": "確かめる前に、照らす先を決める ― 品質特性ごとに、何と比べるかを揃える",
+      "source": "Zenn(AI駆動開発)",
+      "lang": "ja",
+      "published": "2026-11-28",
+      "summary": "検証の前に、品質特性ごとに何と照らし合わせて確かめるかを決めておくべきだという記事（本文未確認、タイトルからの要約）。",
+      "topics": ["ai-dev", "design"],
+      "neta": "B"
+    },
+    {
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "title": "Silently degrading the model's capabilities IS sabotage",
+      "source": "Hacker News Front Page",
+      "lang": "en",
+      "published": "2026-11-28",
+      "summary": "Epic GamesのTim Sweeneyの投稿で、モデルの能力を告知なく下げることは妨害行為だと主張するもの。何を指しての発言かは本文未確認（タイトルからの要約）。",
+      "topics": ["ai-dev"],
+      "neta": "B"
+    },
+    {
+      "url": "https://www.watch.impress.co.jp/docs/series/kodera/2159299.html",
+      "title": "腰を守ろう。座り仕事にエルゴノミクスチェアが最適解なわけ【小寺信良のくらしDX】",
+      "source": "はてなブックマーク IT人気エントリ",
+      "lang": "ja",
+      "published": "2026-11-28",
+      "summary": "座り仕事で腰を守るためにエルゴノミクスチェアが適している理由を解説する連載記事（本文未確認、タイトルからの要約）。",
+      "topics": ["worklife"],
+      "neta": "B"
+    }
+  ],
+  "rejected_count": 7,
+  "capped_count": 54,
+  "failures": []
+}
