@@ -1,0 +1,240 @@
+{
+  "date": "2026-12-13",
+  "items": [
+    {
+      "url": "https://zenn.dev/babyjob/articles/definition-of-ready-from-done",
+      "title": "Doneの定義を整理したら、「どうなればReady？」が見えてきた",
+      "source": "Zenn(アジャイル)",
+      "lang": "ja",
+      "published": "2026-12-12",
+      "summary": "振り返りでPBIの完了条件とUndoneワークを洗い出してDoneの定義を整理したところ、「取り組む背景」など着手前に書くべきものが見え、Readyの定義(受け入れ条件・How・背景・デモ・デザイン・API仕様の6項目)をDoneとセットで決められたという実践記。Readyの認識が揃って着手後の質問や手戻りが減ったとし、AIへの指示も前提が整理されていれば止まりにくいと述べている。",
+      "topics": ["scrum", "agile"],
+      "neta": "S",
+      "hook": "逆転型で入るなら「Readyの定義はDoneから逆算して作る」"
+    },
+    {
+      "url": "https://qiita.com/magicant/items/40437b7209283308da3e",
+      "title": "What と how を正しく区別する",
+      "source": "Qiita(スクラム)",
+      "lang": "ja",
+      "published": "2026-12-12",
+      "summary": "「what」と「how」には複数の定義があり、プロジェクト管理の観点では what=成果物、how=人やAIが行う作業と区別すべきだと説く記事。完成の定義や受け入れ基準は成果物の状態で書くべきで「班長が承認すること」のような基準は属人的になると指摘し、AIへの指示やリポジトリの AGENTS.md も what だけを書いて how はAIに任せる方が性能を活かせるとしている。",
+      "topics": ["scrum", "ai-dev"],
+      "neta": "S",
+      "hook": "逆転型で入るなら「AIに手順を教えるほど、AIは弱くなる」"
+    },
+    {
+      "url": "https://zenn.dev/ebisawa/articles/2ebb263a4d3b4c",
+      "title": "AIコーディング時代におけるドキュメントの役割と、エンジニアが扱う抽象度の変化",
+      "source": "Zenn(AI駆動開発)",
+      "lang": "ja",
+      "published": "2026-12-12",
+      "summary": "AIでコードの資産価値が相対的に下がり「再生成」が現実的になったことと、生成量が人間の理解を超えやすいことから、要件・仕様のドキュメントの重要性が上がったと論じる記事。要件・仕様は維持し続ける資産、設計ドキュメントはAIの作業を事前確認するための使い捨ての中間成果物と位置づけ、自然言語で振る舞いと制約を設計することが新しいプログラミングの形になりつつあると結んでいる。",
+      "topics": ["ai-dev", "design"],
+      "neta": "S",
+      "hook": "逆転型で入るなら「コードは使い捨て、仕様こそが資産」"
+    },
+    {
+      "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
+      "title": "Formal Methods Theater",
+      "source": "はてなブックマーク IT人気エントリ",
+      "lang": "ja",
+      "published": "2026-12-12",
+      "summary": "Hillel Wayne 氏のニュースレター。AIで形式手法が流行する一方、実際の安全性を高めないまま検証を装う「形式手法の演劇」が増えていると警告する。単体テストをLeanに移植しただけの証明、人間が読めないAI生成の仕様、前提を把握していない証明、実行していない証明などを兆候として挙げ、AIに証明を任せるのは形式化の問題をAIの正しさの問題に置き換えているだけだと批判し、証明済みでもテストとレビューは必要だとしている。",
+      "topics": ["ai-dev", "design"],
+      "neta": "S",
+      "hook": "逆転型で入るなら「『AIが証明しました』は安全の証明にならない」"
+    },
+    {
+      "url": "https://speakerdeck.com/tonkotsuboy_com/index-024f6081-d8bb-42a4-9b5c-49b2815a5868",
+      "title": "Claude Codeが作る大量のPRを人間が理解しレビューするための試行錯誤",
+      "source": "はてなブックマーク IT人気エントリ",
+      "lang": "ja",
+      "published": "2026-12-12",
+      "summary": "AIエージェントで1人が1日に数十本のPRを作る状況で、全部を理解してレビューする時間が足りない問題への試行錯誤をまとめたスライド。「まず理解しやすいPRを作る、そのうえで理解する工夫をする」という順で、関心ごとごとのPR分割、繰り返す指摘のESLintルール化、PR本文の型(Why/What changed/Scope/Tradeoffs/Blast Radius/Verification)、動作キャプチャの添付、解説動画の自動生成などを紹介している(スライド本文の多くは画像で、取得できたのは見出しと説明文のみ)。",
+      "topics": ["ai-dev", "team"],
+      "neta": "S",
+      "hook": "逆転型で入るなら「レビューを速くするより、読まなくて済むPRを作れ」"
+    },
+    {
+      "url": "https://takanakahiko.hatenablog.com/entry/2026/12/12/020727",
+      "title": "Skills over MCP の話をさせてくれ - takanakahiko’s blog",
+      "source": "はてなブックマーク IT人気エントリ",
+      "lang": "ja",
+      "published": "2026-12-12",
+      "summary": "タイトルから、AIエージェントへの機能提供でMCPよりスキル(Skills)を優先すべきだという主張を述べるブログ記事とみられる(本文未確認)。",
+      "topics": ["ai-dev"],
+      "neta": "A",
+      "hook": "逆転型で入るなら「MCPを増やすより、スキルを書け」"
+    },
+    {
+      "url": "https://qiita.com/kb14s/items/e9e697aa15e107d51c59",
+      "title": "開発チームの朝会に「雑談する時間」を作ってみた ― 朝の10分間から始めるチームビルディング",
+      "source": "Qiita(アジャイル)",
+      "lang": "ja",
+      "published": "2026-12-11",
+      "summary": "タイトルから、開発チームの朝会に10分程度の雑談時間を設けてチームビルディングに取り組んだ実践記とみられる(本文未確認)。",
+      "topics": ["team", "agile"],
+      "neta": "A",
+      "hook": "逆転型で入るなら「朝会の雑談はムダではなく投資」"
+    },
+    {
+      "url": "https://zenn.dev/kauche/articles/pair-farm-dev-process",
+      "title": "もっと早く、もっと良いものを作るために工夫したこと 「ふたりのファーム」開発の振り返り",
+      "source": "Zenn(アジャイル)",
+      "lang": "ja",
+      "published": "2026-12-12",
+      "summary": "タイトルから、「ふたりのファーム」というプロダクト開発で、より早く良いものを作るために行った開発プロセス上の工夫を振り返る記事とみられる(本文未確認)。",
+      "topics": ["agile", "team"],
+      "neta": "A",
+      "hook": "「早く」と「良く」を両立させた工夫を聞く回に"
+    },
+    {
+      "url": "https://gigazine.net/news/20261212-tsuzuri/",
+      "title": "無料で日本語の文章をAIコーディングエージェントに執筆意図と文機能つきで一文ずつ執筆・レビューさせるスキルと閲覧アプリ「tsuzuri」",
+      "source": "はてなブックマーク IT人気エントリ",
+      "lang": "ja",
+      "published": "2026-12-12",
+      "summary": "タイトルから、AIコーディングエージェントに日本語の文章を一文ずつ、執筆意図と文の機能を付けて書かせ・レビューさせるスキルと閲覧アプリ「tsuzuri」を紹介する記事とみられる(本文未確認)。",
+      "topics": ["ai-dev", "worklife"],
+      "neta": "A",
+      "hook": "コーディングエージェントを文章の相棒にする使い方として"
+    },
+    {
+      "url": "https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "title": "Cloudsmith Launches AI Skills Registry for Agent Skills Governance",
+      "source": "InfoQ",
+      "lang": "en",
+      "published": "2026-12-12",
+      "summary": "タイトルから、パッケージ管理サービスの Cloudsmith がAIエージェント用スキルを管理・統制するためのレジストリを提供開始したと伝えるニュースとみられる(本文未確認)。",
+      "topics": ["ai-dev", "team"],
+      "neta": "A",
+      "hook": "スキルも依存パッケージと同じく管理対象になる、という流れの話題に"
+    },
+    {
+      "url": "https://zenn.dev/pdfractal/articles/c996862f085b5b",
+      "title": "なぜ、「金持ち父さん」と「イシューからはじめよ」は読む価値が無いのか？",
+      "source": "はてなブックマーク IT人気エントリ",
+      "lang": "ja",
+      "published": "2026-12-12",
+      "summary": "タイトルから、定番のビジネス書2冊を「読む価値が無い」と論じる挑発的な書評記事とみられる(本文未確認、主張の中身は要確認)。",
+      "topics": ["worklife"],
+      "neta": "A",
+      "hook": "逆転型で入るなら「名著を読まない方がいい理由」"
+    },
+    {
+      "url": "https://anond.hatelabo.jp/20261212230235",
+      "title": "電気工事士に逃げたエンジニアの末路",
+      "source": "はてなブックマーク IT人気エントリ",
+      "lang": "ja",
+      "published": "2026-12-12",
+      "summary": "タイトルから、ソフトウェアエンジニアから電気工事士に転身した人のその後を語る匿名ダイアリーの投稿とみられる(本文未確認、匿名投稿のため事実関係は未確認)。",
+      "topics": ["worklife"],
+      "neta": "A",
+      "hook": "AI時代のキャリア不安と「手に職」論の入口に"
+    },
+    {
+      "url": "https://qiita.com/okahirocom/items/eb735c141b6e766996ed",
+      "title": "AI時代の最低限セキュリティ - Qiita",
+      "source": "はてなブックマーク IT人気エントリ",
+      "lang": "ja",
+      "published": "2026-12-11",
+      "summary": "タイトルから、AIを使う開発・業務で最低限押さえるべきセキュリティ対策をまとめた記事とみられる(本文未確認)。",
+      "topics": ["ai-dev"],
+      "neta": "B"
+    },
+    {
+      "url": "https://syu-m-5151.hatenablog.com/entry/2026/12/08/113103",
+      "title": "2026年 俺が愛した本たち 技術書編 - じゃあ、おうちで学べる",
+      "source": "はてなブックマーク IT人気エントリ",
+      "lang": "ja",
+      "published": "2026-12-08",
+      "summary": "タイトルから、筆者が2026年に読んで良かった技術書を紹介する年末恒例の書評記事とみられる(本文未確認)。",
+      "topics": ["worklife"],
+      "neta": "B"
+    },
+    {
+      "url": "https://gigazine.net/news/20261212-gpt-6-3-astra/",
+      "title": "OpenAIが高性能AI「GPT-6.3 Astra」をリリース、サブスク利用枠が3倍になりサム・アルトマンCEOは「完全復活」「前バージョンのことは勘弁して」とコメント",
+      "source": "はてなブックマーク IT人気エントリ",
+      "lang": "ja",
+      "published": "2026-12-12",
+      "summary": "タイトルから、OpenAIが新モデル「GPT-6.3 Astra」を公開し、サブスクリプションの利用枠拡大などを伝えるニュースとみられる(本文未確認、性能や条件はOpenAIの一次発表で要確認)。",
+      "topics": ["ai-dev"],
+      "neta": "B"
+    },
+    {
+      "url": "https://www.watch.impress.co.jp/docs/news/2164081.html",
+      "title": "アンソロピック、常時稼働AI「Claude Duet」一般提供 日本でも利用可能",
+      "source": "はてなブックマーク IT人気エントリ",
+      "lang": "ja",
+      "published": "2026-12-11",
+      "summary": "タイトルから、Anthropicが常時稼働型のAI「Claude Duet」を一般提供し、日本でも利用可能になったと伝えるニュースとみられる(本文未確認、機能の詳細は一次発表で要確認)。",
+      "topics": ["ai-dev"],
+      "neta": "B"
+    },
+    {
+      "url": "https://claude.com/pricing",
+      "title": "Claude Ultra Plan now only 10x Pro",
+      "source": "Hacker News Front Page",
+      "lang": "en",
+      "published": "2026-12-12",
+      "summary": "Hacker News で話題になった投稿で、リンク先は Claude の料金ページ。投稿タイトルは Ultra プランの価格が Pro の10倍になったと述べているが、価格や条件は本文未確認のため料金ページで要確認。",
+      "topics": ["ai-dev"],
+      "neta": "B"
+    },
+    {
+      "url": "https://www.gizmodo.jp/article/2612-muse-iphone-widget-creation/",
+      "title": "自分専用のiPhoneウィジェット、Museに頼んだら作れちゃいました | ギズモード・ジャパン",
+      "source": "はてなブックマーク IT人気エントリ",
+      "lang": "ja",
+      "published": "2026-12-12",
+      "summary": "タイトルから、AIツール「Muse」に頼んで自分専用のiPhoneウィジェットを作った体験記とみられる(本文未確認)。非エンジニアがAIでアプリ的なものを作る事例として参考になる。",
+      "topics": ["ai-dev"],
+      "neta": "B"
+    },
+    {
+      "url": "https://www.infoq.com/news/2026/12/cpp-26-contracts-objections/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "title": "C++26 Draft Reopened Over Contracts Objections, Now Finalized Again",
+      "source": "InfoQ",
+      "lang": "en",
+      "published": "2026-12-11",
+      "summary": "タイトルから、C++26 の草案が契約プログラミング(Contracts)機能への異論で再検討され、改めて確定したと伝えるニュースとみられる(本文未確認)。契約による設計の話題の参考情報。",
+      "topics": ["design"],
+      "neta": "B"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "source": "Simon Willison",
+      "lang": "en",
+      "published": "2026-12-11",
+      "summary": "タイトルから、Simon Willison 氏が Datasette に GraphQL 対応を加え、Datasette Agent でクエリを組み立てる仕組みを紹介する連載記事とみられる(本文未確認)。",
+      "topics": ["ai-dev"],
+      "neta": "B"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/business/articles/2612/11/news054.html",
+      "title": "ラーメン山岡家、カメラ映像の確認「4時間→30分」にして生まれた“現場改善の芽” 業務どう変わった？",
+      "source": "はてなブックマーク IT人気エントリ",
+      "lang": "ja",
+      "published": "2026-12-11",
+      "summary": "タイトルから、ラーメン山岡家が店舗カメラ映像の確認時間を4時間から30分に短縮し、浮いた時間から現場改善が生まれた事例を紹介する記事とみられる(本文未確認)。",
+      "topics": ["worklife"],
+      "neta": "B"
+    },
+    {
+      "url": "https://no-slop-ui.dev/",
+      "title": "Show HN: No Slop UI",
+      "source": "Hacker News Front Page",
+      "lang": "en",
+      "published": "2026-12-12",
+      "summary": "Hacker News の Show HN 投稿。タイトルから、AIが生成しがちな画一的・低品質なUI(いわゆる slop)を避けるためのツールやガイドとみられる(本文未確認)。",
+      "topics": ["ai-dev", "design"],
+      "neta": "B"
+    }
+  ],
+  "rejected_count": 8,
+  "capped_count": 56,
+  "failures": []
+}
